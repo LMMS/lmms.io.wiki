@@ -8,16 +8,16 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
    * Locate **proBoot** and click **install** link
 
 
-2. Remove existing header:
+1. Remove existing header:
    * Open `/forum/styles/proboot/template/overall_header.html`
    * Remove entire `headerbar` div, lines `100` - `210`
 
-3. Replace existing header code with custom php:
+1. Replace existing header code with custom php:
    ```html
 <!-- INCLUDEPHP ../navbar.php --><!-- PHP -->create_navbar();<!-- ENDPHP -->
    ```
 
-3. Insert user control links:
+1. Restore user control links:
    * Locate `<ul class="breadcrumb">`
    * Insert before `</ul>`
    ```html
@@ -38,3 +38,28 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 <li class="bb-register"><a href="{U_REGISTER}"><i class="icon-user "></i> {L_REGISTER}</a></li>
 <!-- ENDIF -->
    ```
+
+1. Fix stylesheets
+   * Insert above `{T_THEME_PATH}`
+   ```html
+<link href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet">
+<link href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css" rel="stylesheet">
+<link href="//maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
+   ``` 
+
+   * Insert above `<!-- IF S_CONTENT_DIRECTION eq 'rtl' -->`
+   ```html
+<link rel="stylesheet" type="text/css" href="/css/style.css">
+   ```
+
+   * Open `/forum/styles/proboot/theme/bootstrap.css`
+   * Comment out `navbar` class, lines `3780` - `3787`
+   * Comment out `caret` class, lines `2358` - `2368`
+1. Enable php code to be processed by templates engine
+   * Login to phpBB Administration Control Panel, General Tab, Security Settings, Scroll To Bottom, Allow php in templates, yes, submit
+
+1. Refresh template cache and theme cache
+   * Login to phpBB Administration Control Panel, General Tab, Purge Cache, Run Now
+   * Styles, Themes, proBoot, Refresh
+
+1. Refresh the page and the navbar should be visible
