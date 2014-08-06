@@ -10,15 +10,14 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 
 1. Remove existing header:
    * Open `/forum/styles/proboot/template/overall_header.html`
-   * Remove entire `headerbar` div, lines `100` - `210`
+   * Remove entire `page-header` and `headerbar` divs, lines `99` - `211`
 
 1. Replace page div wrapper
    * Locate `<div class="container-fluid">`
-   * Replace with `<div class="container theme-showcase" role="main">`
-
-1. Replace existing header code with custom php (including comments):
+   * Replace with
    ```html
 <!-- INCLUDEPHP ../navbar.php --><!-- PHP -->create_navbar();<!-- ENDPHP -->
+<div class="container theme-showcase" role="main">
    ```
 
 1. Restore user control links:
