@@ -39,7 +39,7 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 <!-- ENDIF -->
    ```
 
-1. Fix stylesheets
+1. Fix stylesheets:
    * Insert above `{T_THEME_PATH}`
    ```html
 <link href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet">
@@ -58,8 +58,8 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 1. Enable php code to be processed by templates engine
    * Login to phpBB Administration Control Panel, General Tab, Security Settings, Scroll To Bottom, Allow php in templates, yes, submit
 
-1. Refresh template cache and theme cache
+1. Refresh template cache and theme cache:
    * Login to phpBB Administration Control Panel, General Tab, Purge Cache, Run Now
    * Styles, Themes, proBoot, Refresh
 
-1. Refresh the page and the navbar should be visible
+1. Refresh the page and the navbar should be visible.
