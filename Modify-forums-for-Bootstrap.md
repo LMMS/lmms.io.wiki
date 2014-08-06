@@ -12,9 +12,9 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
    * Remove entire headerbar div, lines `100` - `211`
 
 3. Insert user control links:
-   * Locate `<ul class="breadcrumb">
-   * Insert before '</ul>'
-```html
+   * Locate `<ul class="breadcrumb">`
+   * Insert before `</ul>`
+   ```html
 <!-- IF not S_IS_BOT and S_USER_LOGGED_IN -->
 	<!-- IF S_DISPLAY_PM --> 
 		<li style="float:right;"><a href="{U_PRIVATEMSGS}"><i class="icon-envelope "></i> <span class="label label-important">{PRIVATE_MESSAGE_INFO}</span>
@@ -32,4 +32,4 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 <!-- IF not S_USER_LOGGED_IN and S_REGISTER_ENABLED and not (S_SHOW_COPPA or S_REGISTRATION) -->
 	<li class="bb-register"><a href="{U_REGISTER}"><i class="icon-user "></i> {L_REGISTER}</a></li>
 <!-- ENDIF -->
-```
+   ```
