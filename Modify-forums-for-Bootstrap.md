@@ -59,6 +59,8 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
    * Comment out `navbar` class, lines `3780` - `3787`
    * Comment out `caret` class, lines `2358` - `2368`
 
+1. Give table headers a gradient
+
 1. Disable the fixed footer toolbar
    * Open `/forum/styles/proboot/template/overall_header.html`
    * Comment out `<div class="navbar ...>` block lines `55` - `77`
