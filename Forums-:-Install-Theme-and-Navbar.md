@@ -64,9 +64,9 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 1. Disable the fixed footer toolbar
    * Open `/forum/styles/proboot/template/overall_header.html`
    * Comment out `<div class="navbar ...>` block lines `55` - `77`
-   * Optionally add any custom footers from the main page, i.e.
+   * Optionally add any custom footers from the main page before `</body>`, i.e.
    ```html
-<div class="row text-center"><a href="http://www.networkredux.com/"><img src="/img/network_redux.png"></a></div>
+<br><div class="row text-center"><a href="http://www.networkredux.com/"><img src="/img/network_redux.png"></a></div>
    ```
 
 1. Enable php code to be processed by templates engine
