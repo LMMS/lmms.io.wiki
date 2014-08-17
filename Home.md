@@ -1,1 +1,1 @@
-Welcome to the lmms.tuxfamily.org wiki!
+Welcome to the lmms.io wiki!
