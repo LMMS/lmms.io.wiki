@@ -45,10 +45,10 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 1. Fix stylesheets:
    * Insert above `{T_THEME_PATH}`
    ```html
+<link rel="icon" type="image/png" href="/img/logo_sm.png">
 <link href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet">
 <link href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css" rel="stylesheet">
 <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
-<link rel="icon" type="image/png" href="/img/logo_sm.png">
    ``` 
 
    * Insert above `<!-- IF S_CONTENT_DIRECTION eq 'rtl' -->`
