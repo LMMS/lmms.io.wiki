@@ -63,6 +63,7 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 
 
    * Open `/forum/styles/proboot/theme/bootstrap-responsive.css`
+   * Comment out `padding: 0;` line `695`
    * Comment out `navbar-fixed-top, .navbar-fixed-bottom` classes lines `143` - `148`
    * Comment out `navbar-fixed-top` class, lines `687` - `691`
 
