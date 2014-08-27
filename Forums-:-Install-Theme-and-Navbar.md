@@ -56,6 +56,7 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
    ```
 
    * Open `/forum/styles/proboot/theme/bootstrap.css`
+   * Comment out `.navbar .nav > li ` class, lines `3775` - `3778`
    * Comment out `navbar` class, lines `3780` - `3787`
    * Comment out `caret` class, lines `2358` - `2368`
 
