@@ -1,1 +1,1 @@
-Welcome to the lmms.io wiki!
+Please choose an article to read or edit ---->
