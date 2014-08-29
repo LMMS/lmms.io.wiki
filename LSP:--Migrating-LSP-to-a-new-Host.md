@@ -3,7 +3,7 @@
   1.  Create an LSP database
 ```bash
 mysql [-u root -p]
-create database lsp;
+create database somedatabase;
 exit;
 ```
   1.  Extract the SQL dump to a temporary location.
