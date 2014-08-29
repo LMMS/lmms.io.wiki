@@ -17,7 +17,7 @@ create user 'someuser'@'localhost' identified by 'P@SSW0RD';
 ```
   1.  Grant `someuser` permissions on `somedatabase`
 ```mysql
-grant all privileges on lsp.* to 'someuser'@'localhost'
+grant all privileges on somedatabase.* to 'someuser'@'localhost'
 ```
   1.  Edit `inc\mysql.inc.php`
 ```ini
