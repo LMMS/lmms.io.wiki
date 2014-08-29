@@ -28,4 +28,10 @@ $DB_DATABASE = "somedatabase";
 $PAGE_SIZE = 10;
 ```
 
+  1.  Edit `inc\config.inc.php`
+```ini
+$TMP_DIR = '../../../';	// "tmp" is added automatically
+$DATA_DIR = '../../../';
+$LSP_URL = 'http://lmms.io/lsp/index.php';
+```
 ### Under construction
