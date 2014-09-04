@@ -86,7 +86,7 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 
 1. Refresh the page and the navbar should be visible.
 
-1. FastCGI/phpBB/nginx caching fix issue #48 
+1. FastCGI/phpBB/nginx caching fix issue [#48](../issues/48) 
    ```bash
    sudo vi  /home/deploy/lmms.io/public/forum/includes/functions_posting.php
    ```
