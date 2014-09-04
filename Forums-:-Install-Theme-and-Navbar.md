@@ -2,7 +2,7 @@ Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 
 1. Install proBoot BootStrap theme into phpBB3
    * Download the source files https://github.com/shibulijack/proBoot/tarball/master
-   * Unzip the files to `/styles/proBoot folder`
+   * Unzip the files to `/styles/proBoot` folder
    * Login to phpBB Administration Control Panel
    * Click **Styles** Tab
    * Locate **proBoot** and click **install** link
