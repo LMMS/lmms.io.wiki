@@ -19,17 +19,13 @@ create user 'someuser'@'localhost' identified by 'P@SSW0RD';
 ```mysql
 grant all privileges on somedatabase.* to 'someuser'@'localhost'
 ```
-  1.  Edit `inc\mysql.inc.php`
+  1.  Edit `lsp\dbo.php`
 ```ini
 $DB_HOST = "localhost";
 $DB_USER = "someuser";
 $DB_PASS = "P@SSW0RD";
 $DB_DATABASE = "somedatabase";
 $PAGE_SIZE = 10;
-```
-
-  1.  Edit `inc\config.inc.php`
-```ini
 $TMP_DIR = '../../../';	// "tmp" is added automatically
 $DATA_DIR = '../../../';
 $LSP_URL = 'http://lmms.io/lsp/index.php';
