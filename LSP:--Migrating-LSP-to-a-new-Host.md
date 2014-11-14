@@ -19,7 +19,7 @@ create user 'someuser'@'localhost' identified by 'P@SSW0RD';
 ```mysql
 grant all privileges on somedatabase.* to 'someuser'@'localhost'
 ```
-  1.  Edit `lsp\dbo.php`
+  1.  Edit `lsp/dbo.php`
 ```ini
 $DB_HOST = "localhost";
 $DB_USER = "someuser";
