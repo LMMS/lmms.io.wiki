@@ -1,5 +1,10 @@
 **THIS THEME HAS BEEN REPLACED WITH PROBOOT3. THIS TUTORIAL IS NO LONGER VALID**
 
+See here instead:
+https://github.com/LMMS/lmms.io/tree/master/forum/style/template
+
+------------------
+
 Steps to edit phpBB3 to allow a bootstrap theme with integrated boostrap navbar.
 
 1. Install proBoot BootStrap theme into phpBB3
