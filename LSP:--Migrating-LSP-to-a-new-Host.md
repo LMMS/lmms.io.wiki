@@ -1,4 +1,5 @@
-  1.  Obtain a tarball of the SQL database as well as the LSP source code.
+  1.  Obtain a tarball of the SQL database
+  1.  Clone the LSP source code
   1.  Extract the LSP source code to the future location, i.e.  `DOCUMENT_ROOT/public/lsp/`
   1.  Create an LSP database
 ```bash
