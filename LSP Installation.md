@@ -22,6 +22,7 @@ grant all privileges on somedatabase.* to 'someuser'@'localhost'
 ```
   1.  Edit `lsp/dbo.php`
 ```ini
+$DB_TYPE = 'mysql';
 $DB_HOST = "localhost";
 $DB_USER = "someuser";
 $DB_PASS = "P@SSW0RD";
