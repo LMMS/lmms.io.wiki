@@ -3,7 +3,10 @@
   1.  Extract the LSP source code to the future location, i.e.  `DOCUMENT_ROOT/public/lsp/`
   1.  Create an LSP database
 ```bash
-mysql [-u root -p]
+mysql
+# or
+mysql -u root -p
+#     ^--- (Depends on OS) 
 create database somedatabase;
 exit;
 ```
