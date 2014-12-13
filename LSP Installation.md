@@ -4,7 +4,7 @@
   1.  Create an LSP database
 ```bash
 mysql
-# or
+#     or
 mysql -u root -p
 #     ^--- (Depends on OS) 
 create database somedatabase;
