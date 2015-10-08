@@ -12,6 +12,9 @@
  1. Next, login to the Administration Control Panel (link at very bottom of page)
  1. Click Manage Users on the left pane
  1. Paste user's id (e.g. `johndoe`), Submit
+   
+   ![image](https://cloud.githubusercontent.com/assets/6345473/10370841/b2baa4a4-6dae-11e5-80f4-2efe88a5a1ca.png)
+
  1. Make sure the user's posts are all spam by reviewing them
    1. Look for the post count (e.g. `Posts:  17`)
    1. Click the number to display posts
