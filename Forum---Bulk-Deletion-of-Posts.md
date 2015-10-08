@@ -3,6 +3,9 @@
 ###Description
  * Occasionally a spammer hits our forums and creates several (sometimes hundreds) of topics usually advertising a product or service relating to off-topic or inappropriate content.
 
+###Prerequisites
+ * Administrator privileges are required for bulk deletion (moderator permissions are not enough)
+ 
 ###Steps
  1. Document the user's id (e.g. `johndoe`)
  1. Navigate to https://lmms.io/forum/ and login
