@@ -9,7 +9,7 @@
 ###Steps
  1. Document the user's id (e.g. `johndoe`)
  1. Navigate to https://lmms.io/forum/ and login
- 1. Login Administration Control Panel (link at very bottom of page)
+ 1. Next, login to the Administration Control Panel (link at very bottom of page)
  1. Click Manage Users on the left pane
  1. Paste user's id (e.g. `johndoe`), Submit
  1. Make sure the user's posts are all spam by reviewing them
