@@ -17,7 +17,7 @@
 
  1. Make sure the user's posts are all spam by reviewing them
    1. Look for the post count (e.g. `Posts:  17`)
-   1. Click the number to display posts
+   1. Click the number (e.g. `17`) to display posts
    1. If the user has valid posts, DO NOT PROCEED.  Ban user and hand-delete the spam instead.
    1. If the user DOES NOT have any valid posts, proceed.
  1. First, ban user by IP address via "Basic Tools", "Quick Tools", "Ban IP"
