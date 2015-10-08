@@ -7,8 +7,8 @@
  * Administrator privileges are required for bulk deletion (moderator permissions are not enough)
  
 ###Steps
+ 1. If not already, navigate to https://lmms.io/forum/ and login
  1. Document the user's id (e.g. `johndoe`)
- 1. Navigate to https://lmms.io/forum/ and login
  1. Next, login to the Administration Control Panel (link at very bottom of page)
  1. Click Manage Users on the left pane
  1. Paste user's id (e.g. `johndoe`), Submit
@@ -22,3 +22,4 @@
    1. If the user DOES NOT have any valid posts, proceed.
  1. First, ban user by IP address via "Basic Tools", "Quick Tools", "Ban IP"
  1. Second, delete the user and posts via "Delete User" (bottom of page) click "Delete Posts"
+ 1. Navigate back to forum to verify posts have been deleted.
