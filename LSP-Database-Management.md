@@ -66,3 +66,6 @@ You'll need to be granted SSH access by sharing your public key with a server ad
    delete from comments where user_id = 555 and file_id = 555;
    (1 row affected)
    ```
+
+6. `Ctrl+D` to logout of MySQL
+7. `Ctrl+D` again to logout of SSH
