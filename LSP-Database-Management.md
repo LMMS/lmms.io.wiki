@@ -67,5 +67,10 @@ You'll need to be granted SSH access by sharing your public key with a server ad
    (1 row affected)
    ```
 
-6. `Ctrl+D` to logout of MySQL
-7. `Ctrl+D` again to logout of SSH
+6. Or by pattern... 
+   ```mysql
+   select * from comments where text like '%very bad word%';
+   ```
+
+7. `Ctrl+D` to logout of MySQL
+8. `Ctrl+D` again to logout of SSH
