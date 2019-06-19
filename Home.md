@@ -1,1 +1,1 @@
-### **Please, choose an article in the panel on the right to read or edit** -------------->
+### **Please, choose a page in the panel on the right to read or edit** -------->
