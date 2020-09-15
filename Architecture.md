@@ -1,4 +1,4 @@
-> 💡 **Note:** This page is a work-in-progress, please make it better by [editing](./Architecture/_edit) it!
+> 💡 **Note:** This page is a work-in-progress, please make it better by [adding to](./Architecture/_edit) it!
 
 ### Overview
 | Hosting | Operating System | Language(s) | Web Server |
