@@ -1,4 +1,4 @@
-> 💡 **Note:** This page is a work-in-progress, please make it better by editing it!
+> 💡 **Note:** This page is a work-in-progress, please make it better by [editing](./_edit) it!
 
 ### Overview
 | Hosting | Operating System | Language(s) | Web Server |
