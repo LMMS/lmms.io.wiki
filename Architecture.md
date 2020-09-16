@@ -27,4 +27,4 @@
    * 💡 **Note:** Technologies subject to change: [#287](https://github.com/LMMS/lmms.io/pull/287)
 * Wiki:
    * [MediaWiki](https://www.mediawiki.org/) (**deprecated**, read-only)
-   * [GitBook](https://app.gitbook.com/@lmms/s/user-manual/)) (main wiki, 3rd party hosted)
+   * [GitBook](https://app.gitbook.com/@lmms/s/user-manual/) (main wiki, 3rd party hosted)
