@@ -10,14 +10,19 @@
 
 ### Components
 * Main Site: PHP (custom)
-   * Silex (routing)
-   * Twig (templating/rendering)
-   * Bootstrap (layout)
+   * [Silex/Symfony](https://silex.symfony.com/) (routing)
+   * [Twig/Symfony](https://twig.symfony.com/) (templating/rendering)
+   * [Bootstrap](https://getbootstrap.com/) (layout)
    * JavaScript/jQuery (interface)
-   * Webhooks (PHP via [git-deploy](https://github.com/git-deploy/git-deploy))
-* Forums: PHP ([phpbb](https://www.phpbb.com/))
-   * Bootstrap theme provided by [comboot](https://comboot.io/)
-* LSP: PHP
-   * Spaghetti code, custom
+   * [git-deploy](https://github.com/git-deploy/git-deploy) (webhooks)
+   * [Transiflex](https://www.transifex.com/) (translation services)
+* Forums:
+   * [phpbb](https://www.phpbb.com/) (main forums)
+   * [comboot](https://comboot.io/) (bootstrap theme)
+   * [mysql](https://www.mysql.com/) (database)
+* LSP:
+   * [PHP](https://www.php.net) (main lsp)
+   * [mysql](https://www.mysql.com/) (database)
    * Pending migration: [#287](https://github.com/LMMS/lmms.io/pull/287)
+* 
 * ~~Wiki PHP~~ (deprecated, moved to [GitBook](https://app.gitbook.com/@lmms/s/user-manual/))
