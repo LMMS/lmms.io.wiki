@@ -24,6 +24,6 @@
 * LSP:
    * [PHP](https://www.php.net) (main lsp)
    * [mysql](https://www.mysql.com/) (database)
-   * Pending migration: [#287](https://github.com/LMMS/lmms.io/pull/287)
+   * 💡 **Note:** Technologies subject to change: [#287](https://github.com/LMMS/lmms.io/pull/287)
 * 
 * ~~Wiki PHP~~ (deprecated, moved to [GitBook](https://app.gitbook.com/@lmms/s/user-manual/))
