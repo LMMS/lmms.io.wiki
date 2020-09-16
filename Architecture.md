@@ -25,5 +25,6 @@
    * [PHP](https://www.php.net) (main lsp)
    * [mysql](https://www.mysql.com/) (database)
    * 💡 **Note:** Technologies subject to change: [#287](https://github.com/LMMS/lmms.io/pull/287)
-* 
-* ~~Wiki PHP~~ (deprecated, moved to [GitBook](https://app.gitbook.com/@lmms/s/user-manual/))
+* Wiki:
+   * [MediaWiki](https://www.mediawiki.org/) (main wiki, ⚠️ deprecated, read-only)
+   * [GitBook](https://app.gitbook.com/@lmms/s/user-manual/)) (3rd party hosted replacement to MediaWiki, active)
