@@ -72,5 +72,10 @@ You'll need to be granted SSH access by sharing your public key with a server ad
    select * from comments where text like '%very bad word%';
    ```
 
-7. `Ctrl+D` to logout of MySQL
-8. `Ctrl+D` again to logout of SSH
+7. Reset a user's password:
+   ```mysql
+   update users set password = LOWER(SHA1('some_new_password')) where login = 'some_valid_user_name';
+   ```
+
+8. `Ctrl+D` to logout of MySQL
+9. `Ctrl+D` again to logout of SSH
