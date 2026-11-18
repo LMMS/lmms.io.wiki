@@ -1,5 +1,8 @@
 You'll need to be granted SSH access by sharing your public key with a server admin.
 
+> [!NOTE]
+> See also scripts in [`dev/sql`](../tree/master/dev/sql)
+
 1. At the console, login to MySQL as `lsp`
    ```bash
    mysql -u lsp -p
